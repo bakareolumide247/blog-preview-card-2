@@ -1,0 +1,37 @@
+
+    body{
+      background-color: yellow;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: 'figtree',sans-serif;
+    }
+
+    .card{
+      background-color: aliceblue;
+      width: 320px;
+      padding: 24px;
+      border-radius: 20px;
+      border:1px solid black;
+      box-shadow:  8px 8px  0px 0px rgba(0,0,0,1)
+    }
+
+    .hero-img {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 24px;
+    }
+    
+    .badge {
+      background-color: #f4d03f;
+      font-weight: 800px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin: 12px;
+      cursor: pointer;
+    }
+
+    
